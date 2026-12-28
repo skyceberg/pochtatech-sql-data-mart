@@ -71,8 +71,13 @@
 
 ### Скриншоты
 
-- [Общий вид дашборда](screenshots/dashboard_overview.png)
-- [Пример с выбранным отделением и периодом](screenshots/dashboard_filtered.png)
+### Общий вид дашборда
+
+![Общий вид дашборда «Почтатех»](screenshots/dashboard_overview.png)
+
+### Пример с фильтрами
+
+![Дашборд с выбранными отделением и периодом](screenshots/dashboard_filtered.png)
 
 ## Особенности расчётов и допущения
 
